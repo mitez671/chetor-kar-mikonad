@@ -1,4 +1,4 @@
-import {kit,mat,put,box,ball,cyl,tube,ring,group,v,T} from '../scene-kit.js';
+import {kit,mat,put,box,ball,cyl,tube,ring,group,v,T} from '../../scene-kit.js';
 
 const SHOTS=[
   {eye:[3.3,9.3,3.9],target:[.30,8.3,0]},
