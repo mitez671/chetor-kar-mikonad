@@ -1,5 +1,5 @@
-import {createRenderer} from '/scene-renderer.js';
-import {attachViewportGestures} from '/scene-gestures.js';
+import {createRenderer} from '../scene-renderer.js';
+import {attachViewportGestures} from '../scene-gestures.js';
 import * as THREE from "/vendor/three.module.js";
 
 /* -------------------------------------------------------------------------- */

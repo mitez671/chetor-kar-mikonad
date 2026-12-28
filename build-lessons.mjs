@@ -35,5 +35,5 @@ for(const dir of directories.filter(d=>d.isDirectory())){
   await writeFile(path.join(folder,'index.html'),html);
 }
 cards.sort((a,b)=>(a.order??999)-(b.order??999)||a.id.localeCompare(b.id));
-await writeFile(path.join(dist,'catalog.js'),`export const topics = ${JSON.stringify(cards,null,2)};\nexport const routeFor = id => '/topics/'+id+'/';\n`);
+await writeFile(path.join(dist,'catalog.js'),`export const topics = ${JSON.stringify(cards,null,2)};\nexport const routeFor = id => new URL('topics/'+id+'/', import.meta.url).pathname;\n`);
 console.log('Built '+cards.length+' lesson routes');

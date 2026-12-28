@@ -120,4 +120,4 @@ export const topics = [
     "order": 11
   }
 ];
-export const routeFor = id => '/topics/'+id+'/';
+export const routeFor = id => new URL('topics/'+id+'/', import.meta.url).pathname;

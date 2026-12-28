@@ -1,6 +1,6 @@
-import {createRenderer} from '/scene-renderer.js';
-import {attachViewportGestures} from '/scene-gestures.js';
-import * as THREE from '/vendor/three.module.js';
+import {createRenderer} from '../scene-renderer.js';
+import {attachViewportGestures} from '../scene-gestures.js';
+import * as THREE from '../vendor/three.module.js';
 
 /* ============================================================
    شبکه عصبی چطور عبارت منطقی AND را یاد می‌گیرد؟

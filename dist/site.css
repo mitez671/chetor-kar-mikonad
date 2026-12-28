@@ -1,5 +1,5 @@
-@font-face{font-family:Vazirmatn;src:url('/assets/fonts/vazirmatn-arabic-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Vazirmatn;src:url('/assets/fonts/vazirmatn-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url('assets/fonts/vazirmatn-arabic-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Vazirmatn;src:url('assets/fonts/vazirmatn-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
 [hidden]{display:none!important}
 .atlas-header{background:#09121f;border-bottom:1px solid #23344c;color:#eaf1ff;font-family:Vazirmatn,Tahoma,sans-serif;position:relative;z-index:10}
 .atlas-bar{min-height:64px;max-width:1320px;margin:auto;padding:0 clamp(16px,4vw,38px);display:flex;align-items:center;gap:14px;justify-content:space-between}

@@ -1,7 +1,7 @@
-import {createRenderer} from '/scene-renderer.js';
-import {attachViewportGestures} from '/scene-gestures.js';
-import * as T from '/vendor/three.module.js';
-import {RoundedBoxGeometry} from '/vendor/RoundedBoxGeometry.js';
+import {createRenderer} from './scene-renderer.js';
+import {attachViewportGestures} from './scene-gestures.js';
+import * as T from './vendor/three.module.js';
+import {RoundedBoxGeometry} from './vendor/RoundedBoxGeometry.js';
 
 export {T};
 
