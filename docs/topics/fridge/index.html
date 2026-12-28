@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09121f">
+<meta name="description" content="از داخل محفظه تا کمپرسور و شبکهٔ لوله‌های گرم، مسیر جابه‌جایی گرما را ببین.">
+<title>چرا پشت یخچال گرم است؟ | چطور کار می‌کند؟</title>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/lesson.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/airplane-addons/"}}</script>
+</head>
+<body class="atlas-lesson" data-topic="fridge">
+<header class="atlas-header"><div class="atlas-bar">
+<a class="atlas-brand" href="/"><span class="atlas-mark" aria-hidden="true">؟</span> چطور کار می‌کند؟</a>
+<nav class="atlas-nav" aria-label="موضوع‌ها"><a class="atlas-link" href="/#topics">همهٔ موضوع‌ها</a><select class="atlas-picker" id="topicPicker" aria-label="رفتن به موضوع دیگر"></select></nav>
+</div></header>
+<main class="unified-page">
+<section class="unified-intro"><span id="category"></span><h1>چرا پشت یخچال گرم است؟</h1><p id="lead">از داخل محفظه تا کمپرسور و شبکهٔ لوله‌های گرم، مسیر جابه‌جایی گرما را ببین.</p></section>
+<section id="experience" class="unified-experience" aria-label="آزمایش تعاملی">
+<div class="unified-player">
+  <div id="viewport" class="unified-viewport">
+    <canvas id="scene" tabindex="0" aria-label="صحنهٔ سه‌بعدی"></canvas>
+    <div id="pins" class="pins" aria-hidden="true"></div>
+    <figure id="secondary" class="unified-secondary" hidden><canvas id="secondaryCanvas" aria-hidden="true"></canvas><figcaption>پشت پنل</figcaption></figure>
+    <div class="unified-viewbar"><span id="viewLabel"></span><div class="unified-view-actions"><button id="zoomIn" type="button" aria-label="بزرگ‌نمایی">+</button><button id="zoomOut" type="button" aria-label="کوچک‌نمایی">−</button><button id="full" type="button" aria-pressed="false">تمام‌صفحه</button></div></div>
+    <p id="sceneStatus" class="unified-scene-status" role="status">در حال آماده‌سازی صحنه…</p>
+  </div>
+  <div class="unified-transport">
+    <div class="unified-actions"><button id="prev" type="button" aria-label="مرحلهٔ قبلی">قبلی</button><button id="play" type="button" aria-pressed="false">پخش</button><button id="next" type="button" aria-label="مرحلهٔ بعدی">بعدی</button><button id="experiment" type="button" aria-expanded="false" aria-controls="lab">آزمایش</button></div>
+    <div class="unified-timeline"><input type="range" id="timeline" min="0" max="1000" value="0" aria-label="زمان مرحله"><output id="stepCount"></output><button id="restart" type="button" aria-label="شروع از اول">از اول</button></div>
+  </div>
+  <nav class="unified-steps" id="steps" aria-label="مراحل روایت"></nav>
+</div>
+<aside class="unified-side">
+  <section class="unified-card" id="narration" aria-live="polite"><h2 id="stageTitle"></h2><p id="stageDescription"></p><ul id="stagePoints"></ul><p id="stageNote" class="unified-note" hidden></p></section>
+  <section class="unified-card unified-lab" id="lab" aria-labelledby="labTitle">
+    <div class="unified-lab-head"><h2 id="labTitle">آزمایش</h2><button type="button" id="closeLab" aria-label="بستن آزمایش">بستن</button></div>
+    <div id="fields" class="unified-fields"></div>
+    <div id="metrics" class="unified-metrics" hidden></div>
+    <figure class="unified-scope" id="scope" hidden><canvas width="420" height="96" id="scopeCanvas"></canvas><figcaption id="scopeTitle"></figcaption></figure>
+  </section>
+</aside>
+</section>
+<details id="legend" class="unified-card unified-legend" hidden><summary>راهنمای اجزای صحنه</summary><ul id="legendItems"></ul></details>
+<nav id="related" class="atlas-siblings" aria-label="موضوع‌های دیگر"></nav>
+</main>
+<script type="module" src="/lesson-player.js"></script>
+</body>
+</html>
